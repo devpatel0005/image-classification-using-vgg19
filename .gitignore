@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime uploads
+uploads/*
+!uploads/.gitkeep
+
+# Model artifacts (too large for normal GitHub push)
+vgg19.h5
