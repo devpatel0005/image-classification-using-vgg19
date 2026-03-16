@@ -13,6 +13,3 @@ venv/
 # Runtime uploads
 uploads/*
 !uploads/.gitkeep
-
-# Model artifacts (too large for normal GitHub push)
-vgg19.h5
